@@ -92,7 +92,8 @@ in the `charts/` folder and embedded below.
 ### 1. Grouped Bar Chart — Matplotlib
 Mean cell-shape features compared across the two diagnoses.
 
-![Mean shape features by diagnosis](charts/01_matplotlib_bar_shape_features.png)
+<img width="1369" height="808" alt="01_matplotlib_bar_shape_features" src="https://github.com/user-attachments/assets/e9f30525-33d9-4676-8f9d-9457f57bca0a" />
+
 
 Concavity and concave points show the largest gap — malignant nuclei average more than three times
 the benign value for concave points (0.088 vs 0.026). The striking result is the last pair:
@@ -102,7 +103,8 @@ legitimate feature in a table of means but carries almost no diagnostic signal.
 ### 2. Histogram — Matplotlib
 Distribution of mean nucleus radius, with both classes overlaid.
 
-![Mean radius distribution](charts/02_matplotlib_histogram_mean_radius.png)
+<img width="1216" height="772" alt="02_matplotlib_histogram_mean_radius" src="https://github.com/user-attachments/assets/38c85e4e-39c6-4d1c-8c43-bab5a5d5c296" />
+
 
 Benign samples peak tightly around 12 while malignant samples centre near 17 and spread further
 right. The two **overlap between roughly 13 and 17**, where a sample of either class is plausible —
@@ -111,7 +113,8 @@ the clinically important part of the chart.
 ### 3. Scatter Plot — Matplotlib
 Mean radius plotted against mean concave points.
 
-![Radius vs concave points](charts/03_matplotlib_scatter_radius_concave_points.png)
+<img width="1253" height="830" alt="03_matplotlib_scatter_radius_concave_points" src="https://github.com/user-attachments/assets/00d8cfbb-fe37-452b-86a5-e19a3bb4da99" />
+
 
 Adding a second feature resolves most of the histogram's ambiguity. A radius of 15 was genuinely
 ambiguous alone; combined with concave points below 0.04 it sits firmly benign, above 0.08 firmly
@@ -120,7 +123,8 @@ malignant. Pairing a *size* measure with a *shape* measure is what does the work
 ### 4. Box Plot — Seaborn
 Quartile spread of worst nucleus area, with raw observations overlaid.
 
-![Worst area box plot](charts/04_seaborn_boxplot_worst_area.png)
+<img width="1187" height="772" alt="04_seaborn_boxplot_worst_area" src="https://github.com/user-attachments/assets/95e9bc9f-2041-4f5e-8dcd-9a011700a713" />
+
 
 The malignant median sits far above the benign one (means of ~1422 vs ~559) and the malignant box is
 much taller — malignant cases vary far more among themselves. The benign group is tightly packed with
@@ -129,7 +133,8 @@ a cluster of high outliers above its whisker.
 ### 5. Violin Plot — Seaborn
 Density shape of mean texture per diagnosis.
 
-![Mean texture violin plot](charts/05_seaborn_violin_mean_texture.png)
+<img width="1158" height="772" alt="05_seaborn_violin_mean_texture" src="https://github.com/user-attachments/assets/15cef598-5c3f-4c91-90b3-c2db944ad684" />
+
 
 A useful counterexample. The means differ (21.6 vs 17.9), which a table would present as meaningful,
 but the violins overlap across most of their range — texture alone separates the classes poorly.
@@ -137,7 +142,8 @@ but the violins overlap across most of their range — texture alone separates t
 ### 6. Correlation Heatmap — Seaborn
 Pearson correlation across the ten `mean_` features.
 
-![Correlation heatmap](charts/06_seaborn_heatmap_correlation.png)
+<img width="1481" height="1219" alt="06_seaborn_heatmap_correlation" src="https://github.com/user-attachments/assets/8df08090-f4ec-4c92-98c1-6c0c32895e27" />
+
 
 A deep red block appears top-left: **radius, perimeter and area correlate at r = 0.99**, with radius
 vs perimeter at 0.998. This is geometry, not coincidence — all three measure the size of a roughly
@@ -146,7 +152,8 @@ circular nucleus, making them effectively duplicate columns.
 ### 7. Pair Plot — Seaborn
 Scatter plots for every pair of the five most discriminative features.
 
-![Pair plot](charts/07_seaborn_pairplot.png)
+<img width="1684" height="1532" alt="07_seaborn_pairplot" src="https://github.com/user-attachments/assets/6d61ddb4-3ec9-4089-aba9-64b4cc3f0749" />
+
 
 Every diagonal density curve shows two overlapping humps, confirming no single feature splits the
 classes. The off-diagonal panels do far better, especially those pairing a size feature with a shape
